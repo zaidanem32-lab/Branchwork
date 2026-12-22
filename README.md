@@ -34,7 +34,7 @@ Make sure you have the following installed:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/branchwork.git
+   git clone https://github.com/zaidanem32-lab/branchwork.git
    cd branchwork
    ```
 
