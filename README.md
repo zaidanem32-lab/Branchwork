@@ -21,52 +21,9 @@ Branchwork is a clean, developer-focused workspace designed to take the friction
 
 ## Getting Started
 
-### Prerequisites
+### Link
 
-Make sure you have the following installed:
-- [Git](https://git-scm.com/)
-- Node.js (or your preferred runtime—update this line to match your stack)
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/zaidanem32-lab/branchwork.git
-   cd branchwork
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Run the project:**
-   ```bash
-   npm start
-   ```
-
----
-
-## Usage
-
-*(Add a brief example, CLI command, or screenshot of Branchwork in action here.)*
-
-```bash
-# Example command
-branchwork status
-```
-
----
-
-## Contributing
-
-Contributions are always welcome! Whether you are fixing a bug, improving documentation, or proposing a new feature:
-
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/your-feature`).
-3. Commit your changes (`git commit -m "Add your feature"`).
-4. Push to the branch (`git push origin feature/your-feature`).
-5. Open a Pull Request.
+https://branchwork-mind-map.ai.studio/
 
 ---
 
