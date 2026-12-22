@@ -23,7 +23,7 @@ Branchwork is a clean, developer-focused workspace designed to take the friction
 
 ### Link
 
-https://branchwork-mind-map.ai.studio/
+[https://branchwork-mind-map.ai.studio/](https://branchwork.ai.studio)
 
 ---
 
